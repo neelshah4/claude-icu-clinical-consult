@@ -1,0 +1,10 @@
+{
+  "name": "icu-clinical-consult",
+  "version": "1.0.0",
+  "description": "Multi-agent adversarial critical-care consult. Four independent reviewers (bedside reasoning, guidelines, human pathophysiology, basic science) converge through a synthesizer. Decision support for licensed clinicians.",
+  "author": {
+    "name": "Neel Shah, MD, MSc"
+  },
+  "homepage": "https://github.com/neelshah4/claude-icu-clinical-consult",
+  "license": "MIT"
+}
