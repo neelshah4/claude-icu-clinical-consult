@@ -4,6 +4,16 @@ All notable changes to this plugin are documented here.
 Format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/);
 versioning follows [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.2.0] - 2026-08-31
+
+### Changed
+- Version realigned to match the skill's own declared version (v1.2). The initial
+  publication used a placeholder 1.0.0.
+- README expanded substantially: worked examples with sample output, configuration,
+  troubleshooting, limitations, and design rationale.
+- Added all three mode examples with sample output, the evidence hierarchy, and an expanded scope and limitations statement.
+
+
 ## [1.0.0] - 2026-08-31
 
 ### Added
