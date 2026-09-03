@@ -26,3 +26,4 @@ versioning follows [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 ### Changed
 - `extras/icu-consult.js` ships as a manual-install workflow; Claude Code does not
   load `workflows/` from a plugin.
+2026-09-03 (v1.2.1): Sync from canonical: Versions entry for the 2026-08-29 Self-improvement block reworded; bundled fabrication-audit updated to match its 2026.9.3 release.

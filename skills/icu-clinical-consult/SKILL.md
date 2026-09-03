@@ -450,7 +450,7 @@ Per-run case facts stay in this skill's own case log / memory store; only
 
 ## Versions
 
-- 2026-08-29 — Added the `## Self-improvement` section.
+- 2026-08-29 — Added the lint-enforced `## Self-improvement` contract block (capture via `skill-observation-add.sh`); no behavioral change.
 - **v1.2** (2026-07-24) — Opus 5 migration pass. Executed the progressive-disclosure split
   flagged in v1.1: the four agents' personas, tasks, search strategies, and internal output
   formats moved verbatim to `references/agent-panel.md`, with a mandatory-read pointer and a
