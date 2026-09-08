@@ -212,7 +212,7 @@ The convergence indicator tells you how much the four actually agreed. Four-of-f
 **The deterministic workflow.** `extras/icu-consult.js` runs the same panel as a scripted workflow. Claude Code does not load `workflows/` from a plugin, so copy it manually:
 
 ```bash
-cp extras/icu-consult.js ~/.claude/workflows/
+cp extras/icu-consult.js <your Claude Code workflows directory>/
 ```
 
 ---

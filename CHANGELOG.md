@@ -26,4 +26,15 @@ versioning follows [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 ### Changed
 - `extras/icu-consult.js` ships as a manual-install workflow; Claude Code does not
   load `workflows/` from a plugin.
-2026-09-03 (v1.2.1): Sync from canonical: Versions entry for the 2026-08-29 Self-improvement block reworded; bundled fabrication-audit updated to match its 2026.9.3 release.
+## [1.2.2] - 2026-09-08
+
+### Changed
+- SKILL.md body trimmed from 4,107 to 2,504 words: version notes, dated case history (including the cefoxitin/Bacteroides surveillance incident), and narrative detail moved to a new `skills/icu-clinical-consult/references/history.md`, with a one-line pointer left in SKILL.md. The four-agent panel, the three consult modes, the Mode C antimicrobial-surveillance pre-flight gate, and every fire/skip rule are unchanged.
+- Bundled `fabrication-audit` updated to its own 2026.9.8 release (see that plugin's changelog): SKILL.md trimmed from 3,257 to 1,744 words, with a new `skills/fabrication-audit/references/history.md`.
+- The feedback-loop section in both bundled skills has its body rewritten as a generic issue-driven prompt with no internal script or path names.
+- Every internal user-machine path reference removed from SKILL.md, references, and README; the README's local-install command now points at a generic workflows directory rather than a literal path.
+
+## [1.2.1] - 2026-09-03
+
+### Changed
+- Sync from canonical: Versions entry for the 2026-08-29 feedback-loop block reworded; bundled fabrication-audit updated to match its 2026.9.3 release.
