@@ -13,7 +13,7 @@ description: >
   would reason through. Use this skill even for seemingly simple clinical questions — err
   on the side of triggering. Do NOT use for grant writing, manuscript editing, literature
   reviews, data analysis, or non-clinical academic tasks.
-lastReviewed: 2026-09-08
+lastReviewed: 2026-09-24
 ---
 # Multi-Agent Adversarial ICU Clinical Consult
 
@@ -364,6 +364,9 @@ PubMed/web calls in Phase 0.5.
 
 Case log, dated version notes, and the retired Known Failure Modes table live in
 `references/history.md` — open it for why a given gate exists, not for current behavior.
+
+## Web fallback
+WebFetch and WebSearch stay first. If the Parallel Search MCP is installed (`claude mcp add --transport http parallel-search https://search.parallel.ai/mcp`) and WebFetch returns a 4xx/5xx, a paywall or bot wall, a redirect it cannot follow, or a page missing the target content, retry once with `mcp__parallel-search__web_fetch` (same URL, a narrow `objective`); if WebSearch returns nothing usable, retry with `mcp__parallel-search__web_search`. Parallel returns query-matched excerpts, not the full page, so a value missing from the excerpt is unverified, not absent. Never put PHI, unpublished manuscript or grant text, or credentials in a Parallel query, and never use it to get past a login or CAPTCHA gate. Name the tool that verified each item.
 
 ## Feedback loop
 Found a missed edge case, a wrong-shaped output, or a rule that misfires?
