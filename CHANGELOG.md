@@ -4,6 +4,13 @@ All notable changes to this plugin are documented here.
 Format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/);
 versioning follows [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.2.4] - 2026-11-01
+
+### Changed
+- Mode A intake is now acuity-aware. If weight, trajectory, support and the decision are all given and no deciding value is missing, the consult asks no questions and answers. If the case is time-critical and the recommendation holds across the plausible values of a missing item, it proceeds and writes one `Assumed:` line naming the item and the value taken. Otherwise it asks only the one to three values that decide the recommendation.
+- The consult never states that a deciding value is unknown, and never assumes it silently, in place of asking.
+- README intake counts updated to match.
+
 ## [1.2.3] - 2026-09-24
 
 ### Added

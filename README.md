@@ -61,7 +61,7 @@ Detected from your first message. Ambiguous input defaults to Mode A.
 
 | Mode | Trigger | Intake |
 |---|---|---|
-| **A — Patient scenario** | A specific patient with data | 3–5 questions |
+| **A — Patient scenario** | A specific patient with data | 0–3 deciding questions |
 | **B — Mechanism** | "How does X affect Y", physiology, drug effect | 1+ question |
 | **C — Antimicrobial** | Spectrum, coverage, de-escalation | 1+ question, plus a pre-flight gate |
 
@@ -190,7 +190,7 @@ Neither gate is optional and neither counts against the roster cap.
 
 | Phase | What happens |
 |---|---|
-| **0** | Mode detection, then 3–5 clarifying questions (1+ for B/C) |
+| **0** | Mode detection, then 0–3 deciding questions for Mode A (1+ for B/C) |
 | **0.5** | Antimicrobial pre-flight gate — Mode C only, required tool calls |
 | **1** | Four agents reason independently, in parallel when subagents are available |
 | **2** | Adversarial cross-check — find and route the disagreements |

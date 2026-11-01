@@ -13,7 +13,7 @@ description: >
   would reason through. Use this skill even for seemingly simple clinical questions — err
   on the side of triggering. Do NOT use for grant writing, manuscript editing, literature
   reviews, data analysis, or non-clinical academic tasks.
-lastReviewed: 2026-09-24
+lastReviewed: 2026-11-01
 ---
 # Multi-Agent Adversarial ICU Clinical Consult
 
@@ -69,6 +69,8 @@ Gather what's not already provided:
 
 Ask only what is clinically relevant and not already provided: the 3–5 most
 decision-altering data gaps, not an interrogation.
+
+Acuity-aware intake (Mode A): first name the values that would change the recommendation. If weight, trajectory, support and the decision are all given and no deciding value is missing, ask zero questions and answer; the minimum of 3 does not apply. If the case is time-critical AND the recommendation holds across the plausible values of a missing item, proceed and write one `Assumed:` line naming the item and the value taken. Otherwise ask only the 1 to 3 values that decide the recommendation, urgent or not, and skip the rest of the checklist. Never state that a deciding value is unknown, and never assume it silently, instead of asking.
 
 ### Mode B — Clarifying the Question
 
