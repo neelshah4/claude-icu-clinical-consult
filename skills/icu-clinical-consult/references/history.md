@@ -30,6 +30,16 @@ knowledge. This is the case that added Mode C, Phase 0.5, the Phase 3 rename to
 
 ## Versions
 
+- **v1.3.1** (2026-11-16) — Population-and-evidence-source line (Writing Rule 9), clinician-set scope/length override beside the mode templates, manuscript-review and grant-review handoffs in Integration.
+- **v1.3.0** (2026-11-16) — Truthful-workflow pass. Workflow `icu-consult.js` now returns the GATED consult (cleaned
+  text or in-place `[UNVERIFIED]` / `[CITATION NEEDED]` patches), keeps the pre-gate text in `preGateConsult`, names a gate
+  that did not run in `GATE_NOT_RUN`, and halts on `SYNTHESIS_FAILED`; the citation gate runs on the fabrication-gated
+  text. One Decision-support rule in SKILL.md, referenced by the synthesizer agent and the workflow (the three had
+  three different disclaimer rules). One Phase 0 count rule (0 to 3 questions, any mode).
+  SKILL.md now says what the workflow runs and what the main loop must do (Phase 0 intake, Mode C Phase 0.5 pull,
+  Phase 4.5 convergence round); `references/agent-panel.md` is read only on the inline pipeline. Description rewritten
+  with triggers and exclusions inside its first 300 characters. Synthesizer agent: gates and convergence are no longer
+  claimed as its own steps.
 - 2026-08-29 — Added the lint-enforced `## Feedback loop` contract block (capture via an internal tracking script); no behavioral change.
 - **v1.2** (2026-07-24) — Opus 5 migration pass. Executed the progressive-disclosure split
   flagged in v1.1: the four agents' personas, tasks, search strategies, and internal output

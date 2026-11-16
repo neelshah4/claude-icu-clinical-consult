@@ -4,6 +4,25 @@ All notable changes to this plugin are documented here.
 Format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/);
 versioning follows [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.3.1] - 2026-11-16
+
+### Added
+- Population line (Writing Rule 9): every consult opens with one line naming the population the answer is written for and the population the cited evidence comes from, and what does not transfer when they differ.
+- Scope and length override: an explicit scope or length instruction from the clinician replaces the mode template and word budget; excluded sections are omitted, the consult names what it left out, and safety-critical caveats and `[UNVERIFIED]` / `[CITATION NEEDED]` markers stay. In a patient scenario a narrow question ("just check the dose") is answered first and does not remove the short whole-patient check.
+- Integration handoffs for manuscript and grant requests, to a manuscript-review skill and a grant-review skill if installed.
+
+## [1.3.0] - 2026-11-16
+
+### Changed
+- Intake follows one rule: 0 to 3 questions in any mode, only for values that change the recommendation. Mode B and C no longer set a minimum of one question.
+- The disclaimer and no-orders rule is stated once, as the Decision-support rule in SKILL.md; the synthesizer agent and the workflow point to it. The emergent-decision line and the triage decline are unchanged.
+- The skill description is shorter and leads with triggers and exclusions, and states that the Workflow path runs the panel and both gates only.
+- SKILL.md states what `extras/icu-consult.js` runs and what the caller does itself (intake, the Mode C surveillance pull, the convergence round).
+- Synthesizer agent: it states that the orchestrator runs the fabrication and citation gates, labels its convergence indicator self-assessed when no adversary round output is supplied, and keeps "You do NOT issue autonomous treatment directives".
+- `extras/icu-consult.js` returns the gated consult in `consult.output`: the gate's cleaned text when it keeps at least 85% of the original length, otherwise the original with flagged doses, thresholds and percentages marked `[UNVERIFIED]` and flagged identifiers replaced by `[CITATION NEEDED]`. The citation gate runs on the fabrication-gated text.
+- `extras/icu-consult.js` adds `preGateConsult`, `gateStatus` (`GATED`, `PARTIAL`, `UNGATED`) and `GATE_NOT_RUN` to its result, and halts with `SYNTHESIS_FAILED` when the synthesizer returns no text.
+- README intake, convergence, workflow-result and version passages updated to match.
+
 ## [1.2.4] - 2026-11-01
 
 ### Changed

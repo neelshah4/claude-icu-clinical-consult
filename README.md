@@ -62,8 +62,10 @@ Detected from your first message. Ambiguous input defaults to Mode A.
 | Mode | Trigger | Intake |
 |---|---|---|
 | **A — Patient scenario** | A specific patient with data | 0–3 deciding questions |
-| **B — Mechanism** | "How does X affect Y", physiology, drug effect | 1+ question |
-| **C — Antimicrobial** | Spectrum, coverage, de-escalation | 1+ question, plus a pre-flight gate |
+| **B — Mechanism** | "How does X affect Y", physiology, drug effect | 0–3 deciding questions |
+| **C — Antimicrobial** | Spectrum, coverage, de-escalation | 0–3 deciding questions, plus a pre-flight gate |
+
+In every mode the consult asks only for values that would change the recommendation, never to fill a quota.
 
 ---
 
@@ -190,14 +192,16 @@ Neither gate is optional and neither counts against the roster cap.
 
 | Phase | What happens |
 |---|---|
-| **0** | Mode detection, then 0–3 deciding questions for Mode A (1+ for B/C) |
+| **0** | Mode detection, then 0–3 deciding questions in any mode |
 | **0.5** | Antimicrobial pre-flight gate — Mode C only, required tool calls |
 | **1** | Four agents reason independently, in parallel when subagents are available |
 | **2** | Adversarial cross-check — find and route the disagreements |
 | **3A/3B** | Validation, then the fabrication and citation gates |
 | **4** | Synthesis into a colleague-to-colleague consult with a convergence indicator |
 
-The convergence indicator tells you how much the four actually agreed. Four-of-four agreement on a hard question means something. Two-of-four means the question is genuinely open, and you should read the divergence section rather than the summary.
+The convergence indicator tells you how much the four actually agreed. Four-of-four agreement on a hard question means something. Two-of-four means the question is genuinely open, and you should read the divergence section rather than the summary. When the synthesizer cannot re-invoke a reasoner as an adversary (the scripted workflow, or any run without an Agent tool), the indicator is labelled self-assessed.
+
+Every consult opens with one population line: who the answer is written for and where the cited evidence comes from, with what does not transfer when the two differ. A scope or length instruction from you ("physiology and main points only") overrides the mode template; the consult omits the excluded sections, names what it left out, and keeps safety-critical caveats and `[UNVERIFIED]` markers.
 
 ---
 
@@ -215,11 +219,13 @@ The convergence indicator tells you how much the four actually agreed. Four-of-f
 cp extras/icu-consult.js <your Claude Code workflows directory>/
 ```
 
+The workflow returns the gated consult in `consult.output`: the gate's cleaned text when it keeps at least 85% of the original length, otherwise the original with each flagged dose, threshold or percentage marked `[UNVERIFIED]` and each flagged identifier replaced by `[CITATION NEEDED]`. The pre-gate text is in `preGateConsult`, `gateStatus` is `GATED`, `PARTIAL` or `UNGATED`, and `GATE_NOT_RUN` names any gate that errored, returned nothing or checked nothing. The workflow does not run the intake questions, the Mode C surveillance pull or a convergence adversary round; the caller supplies the case answers and any surveillance table in `caseText`.
+
 ---
 
 ## Troubleshooting
 
-**It asked five questions before answering.** Mode A intake. The questions are the ones that change the differential. Answer them, or say "just do it".
+**It asked questions before answering.** Intake asks at most three, and only for values that change the recommendation. Answer them, or say "just do it".
 
 **Only one agent ran.** The Agent tool was unavailable and it degraded to an inline pipeline. It says so. Check subagents are enabled.
 
@@ -252,7 +258,7 @@ cp extras/icu-consult.js <your Claude Code workflows directory>/
 
 ## Version
 
-`1.2.0`, matching the skill's internal `v1.2`. See [CHANGELOG.md](CHANGELOG.md).
+`1.3.1`, matching the skill's internal `v1.3.1`. See [CHANGELOG.md](CHANGELOG.md).
 
 ## Contributing
 
