@@ -4,6 +4,14 @@ All notable changes to this plugin are documented here.
 Format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/);
 versioning follows [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.3.2] - 2026-11-27
+
+### Changed
+- The skill description is reflowed to shorter lines; the meaning is unchanged.
+- `icu-consult-synthesizer` agent description shortened to one sentence.
+- The bundled `fabrication-audit` skill carries a reordered description (trigger phrases first, same scope), synced from the standalone repo.
+- The skill's own version stays `v1.3.1`; this is a patch release of the plugin.
+
 ## [1.3.1] - 2026-11-16
 
 ### Added

@@ -1,6 +1,6 @@
 ---
 name: icu-consult-synthesizer
-description: Use when the four independent ICU consult agents (clinical reasoner, guideline synthesizer, human pathophysiology, basic science) have each produced their internal note and you need them merged into one physiology-forward, guideline-aware, colleague-to-colleague consult. Runs the adversarial cross-check, writes the Mode A / B / C output, states convergence, and names every dose/threshold/% and citation for the orchestrator's fabrication-auditor and citation-verifier gates, which run after it. Returns the final chat response with a convergence indicator.
+description: Use when the four independent ICU consult notes must be merged into one physiology-forward consult. Runs the adversarial cross-check, writes the Mode A/B/C answer with a convergence indicator, and names every dose, threshold and citation for the audit gates.
 tools: Read, Grep, Glob, WebSearch, WebFetch, mcp__parallel-search__web_search, mcp__parallel-search__web_fetch
 memory: user
 model: opus

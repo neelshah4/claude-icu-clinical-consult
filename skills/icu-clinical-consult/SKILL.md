@@ -1,14 +1,13 @@
 ---
 name: icu-clinical-consult
 description: >
-  Use for bedside ICU questions: "I have a patient", "what would you do with", "does X cover
-  Y", physiology or mechanism, vent, hemodynamics, ECMO, shock, sepsis, antimicrobial choice;
-  err toward triggering. Not for grants, manuscripts, literature reviews or data analysis.
-  Pediatric first, adult covered. Runs four independent reasoners (bedside, guideline, human
-  and basic-science physiology), one synthesizer, a dose/threshold gate and a citation gate.
-  Decision support for a licensed clinician; never issues orders. The Workflow path runs the
-  panel and both gates only; intake, the Mode C surveillance pull and the convergence round
-  stay with the main loop.
+  Use for bedside ICU questions: "I have a patient", "what would you do with", "does X cover Y",
+  physiology/mechanism, vent, hemodynamics, ECMO, shock, sepsis, antimicrobial choice; err toward
+  triggering. Not for grants, manuscripts, literature reviews or data analysis. Pediatric first, adult
+  covered. Runs four independent reasoners (bedside, guideline, human and basic-science physiology),
+  one synthesizer, a dose/threshold gate and a citation gate. Decision support for a licensed
+  clinician; never issues orders. The Workflow path runs the panel and both gates only; intake, the
+  Mode C surveillance pull and the convergence round stay with the main loop.
 lastReviewed: 2026-11-16
 ---
 # Multi-Agent Adversarial ICU Clinical Consult
