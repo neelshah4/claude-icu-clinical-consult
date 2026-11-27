@@ -258,7 +258,7 @@ The workflow returns the gated consult in `consult.output`: the gate's cleaned t
 
 ## Version
 
-`1.3.2`, a patch release on the skill's internal `v1.3.1`. See [CHANGELOG.md](CHANGELOG.md).
+`1.3.3`, a patch release on the skill's internal `v1.3.1`. See [CHANGELOG.md](CHANGELOG.md).
 
 ## Contributing
 

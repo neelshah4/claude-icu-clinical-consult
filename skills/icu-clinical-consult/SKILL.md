@@ -378,7 +378,7 @@ surveillance-specific PubMed/web calls in Phase 0.5.
 - A **manuscript** ask ("review my draft / manuscript the way a journal would") hands off to
   a manuscript-review skill, if installed; a **grant** ask hands off to a grant-review skill, if installed.
 - A **formal document** ask (treatment plan, clinical report) hands off to `treatment-plans`
-  or `clinical-reports`; a **literature review** ask hands off to `literature-review`.
+  or `clinical-reports`; a **literature review** ask hands off to `deep-research` (if installed), then citation verification.
 - `prompt-optimizer` still runs silently on the initial question before this skill executes.
 
 ## What This Skill Does NOT Do

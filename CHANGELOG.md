@@ -4,6 +4,11 @@ All notable changes to this plugin are documented here.
 Format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/);
 versioning follows [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.3.3] - 2026-11-27
+
+### Changed
+- A literature-review request now hands off to `deep-research` (if installed). The `literature-review` skill it named before is no longer maintained.
+
 ## [1.3.2] - 2026-11-27
 
 ### Changed
