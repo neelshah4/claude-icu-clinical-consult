@@ -9,7 +9,7 @@ description: >-
   processing times, version numbers, current officeholders, drug doses, sports stats/cap hits, ETF/stock
   specifics, salaries, antimicrobial susceptibility/resistance rates; embedded sub-claims in longer
   responses get the same treatment. Runs silently, fixes the draft before sending.
-lastReviewed: 2026-09-24
+lastReviewed: 2026-11-30
 ---
 # Fabrication audit — silent verification pass
 
@@ -119,7 +119,7 @@ Anti-pattern worked examples (jurisdiction, fee, dose, surveillance-percentage f
 
 ## Execution mode and multi-agent guardrails
 
-Preferred: dispatch the `fabrication-auditor` subagent (`this plugin's `agents/` directory` for Claude Code, `.claude/agents/` for Cowork) to run Step 1-5 in its own context, if the `Agent`/`Task` tool is available. If the tool is unavailable, run Step 1-5 inline.
+When the `Agent`/`Task` tool is available, dispatch the `fabrication-auditor` subagent (`this plugin's `agents/` directory` for Claude Code, `.claude/agents/` for Cowork) to run Step 1-5 in its own context; the dispatch is required, and the loop that wrote the draft does not audit it. When the Agent tool is NOT available on this surface (no Agent tool exists), run Step 1-5 inline and say in the output that the audit ran inline.
 
 Guardrails for any multi-agent context (research subagent + parent, or orchestrated workflow):
 

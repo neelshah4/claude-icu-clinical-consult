@@ -4,6 +4,11 @@ All notable changes to this plugin are documented here.
 Format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/);
 versioning follows [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.3.4] - 2026-11-30
+
+### Changed
+- The bundled `fabrication-audit` skill is synced from the standalone repo: dispatching the `fabrication-auditor` subagent is required when the `Agent`/`Task` tool is available, and an inline audit says in its output that it ran inline. The consult skill and its agents are unchanged.
+
 ## [1.3.3] - 2026-11-27
 
 ### Changed

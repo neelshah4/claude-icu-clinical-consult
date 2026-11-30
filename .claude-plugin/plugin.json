@@ -1,6 +1,6 @@
 {
   "name": "icu-clinical-consult",
-  "version": "1.3.3",
+  "version": "1.3.4",
   "description": "Multi-agent adversarial critical-care consult. Four independent reviewers (bedside reasoning, guidelines, human pathophysiology, basic science) converge through a synthesizer. Decision support for licensed clinicians.",
   "author": {
     "name": "Neel Shah, MD, MSc"
